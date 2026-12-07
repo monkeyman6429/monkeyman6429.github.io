@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.cursedarena.app",
+    "sha256_cert_fingerprints": ["D3:67:20:E9:F3:24:56:2E:98:C8:DA:14:6B:B4:AB:0C:A4:A1:A0:7A:F9:79:D7:40:4A:93:B4:68:A1:3B:55:60"]
+  }
+}]
